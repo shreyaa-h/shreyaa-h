@@ -1,4 +1,8 @@
-## Hi there 👋
+# Hi, I'm Shreya 
+1st-year ECE student at Bangalore Institute of Technology.
+
+Learning Python, building small apps, and exploring embedded systems.
+Documenting my journey here.
 
 <!--
 **shreyaa-h/shreyaa-h** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
